@@ -12,6 +12,7 @@ public class JsonLoanRepository : ILoanRepository
         _jsonData = jsonData;
     }
 
+
     public async Task<Loan?> GetLoan(int id)
     {
         await _jsonData.EnsureDataLoaded();
